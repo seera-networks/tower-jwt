@@ -290,7 +290,7 @@ where
                     jsonwebtoken::errors::ErrorKind::MissingAlgorithm => {
                         StatusCode::INTERNAL_SERVER_ERROR
                     }
-                    jsonwebtoken::errors::ErrorKind::Crypto(_) => StatusCode::SERVICE_UNAVAILABLE,
+                    jsonwebtoken::errors::ErrorKind::Provider(_) => StatusCode::SERVICE_UNAVAILABLE,
                     _ => StatusCode::INTERNAL_SERVER_ERROR,
                 }
             })?
@@ -361,7 +361,7 @@ mod tests {
                 );
                 match err.kind() {
                     jsonwebtoken::errors::ErrorKind::Json(_) => StatusCode::INTERNAL_SERVER_ERROR,
-                    jsonwebtoken::errors::ErrorKind::Crypto(_) => StatusCode::SERVICE_UNAVAILABLE,
+                    jsonwebtoken::errors::ErrorKind::Provider(_) => StatusCode::SERVICE_UNAVAILABLE,
                     _ => StatusCode::INTERNAL_SERVER_ERROR,
                 }
             })
