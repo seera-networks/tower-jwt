@@ -17,7 +17,7 @@ jsonwebtoken = "10.3.0"
 pin-project = "1.1.5"
 serde = { version = "1.0.197", features = ["derive"] }
 time = "0.3.47"
-tower = { version = "0.4.13", default-features = false }
+tower = { version = "0.5.3", default-features = false }
 tracing = "0.1.40"
 
 [dev-dependencies]
