@@ -1,10 +1,10 @@
 [package]
-name = "tower-jwt"
+name = "seera-tower-jwt"
 description = "Tower middleware to parse JWTs on Authorization Bearers"
-version = "0.2.1"
+version = "0.3.0-p1"
 license = "Apache-2.0"
-repository = "https://github.com/shuttle-hq/tower-jwt"
-documentation = "https://docs.rs/tower-jwt"
+repository = "https://github.com/seera-networks/tower-jwt"
+documentation = "https://docs.rs/seera-tower-jwt"
 edition = "2021"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html

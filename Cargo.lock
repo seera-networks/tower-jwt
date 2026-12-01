@@ -1066,6 +1066,26 @@ dependencies = [
 ]
 
 [[package]]
+name = "seera-tower-jwt"
+version = "0.3.0-p1"
+dependencies = [
+ "async-trait",
+ "axum",
+ "chrono",
+ "headers",
+ "http",
+ "http-body-util",
+ "jsonwebtoken",
+ "pin-project",
+ "ring",
+ "serde",
+ "time",
+ "tokio",
+ "tower 0.5.3",
+ "tracing",
+]
+
+[[package]]
 name = "semver"
 version = "1.0.28"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1365,26 +1385,6 @@ dependencies = [
  "tokio",
  "tower-layer",
  "tower-service",
- "tracing",
-]
-
-[[package]]
-name = "tower-jwt"
-version = "0.2.1"
-dependencies = [
- "async-trait",
- "axum",
- "chrono",
- "headers",
- "http",
- "http-body-util",
- "jsonwebtoken",
- "pin-project",
- "ring",
- "serde",
- "time",
- "tokio",
- "tower 0.5.3",
  "tracing",
 ]
 
