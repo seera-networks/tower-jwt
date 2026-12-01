@@ -1,3 +1,5 @@
+> **Note:** This is a fork of [shuttle-hq/tower-jwt](https://github.com/shuttle-hq/tower-jwt), maintained by SEERA Networks for internal use in the software it develops.
+
 Tower middleware to parse JWT tokens off the Authorization Bearer of requests and store the deserialized claims on the
 request extension.
 
