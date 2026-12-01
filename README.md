@@ -15,7 +15,7 @@ use http_body_util::Empty;
 use serde::Deserialize;
 use std::convert::Infallible;
 use tower::{Service, ServiceBuilder, ServiceExt};
-use tower_jwt::{DecodingKey, JwtLayer, RequestClaim, Validation};
+use seera_tower_jwt::{DecodingKey, JwtLayer, RequestClaim, Validation};
 
 // Setup your claim with the fields you want to extract
 #[derive(Clone, Deserialize, Debug)]
@@ -107,7 +107,7 @@ use ring::{
 };
 use serde::Deserialize;
 use tower::ServiceExt;
-use tower_jwt::{DecodingKey, JwtLayer, RequestClaim, Validation};
+use seera_tower_jwt::{DecodingKey, JwtLayer, RequestClaim, Validation};
 
 // Setup your claim with the fields you want to extract
 #[derive(Deserialize, Clone)]
