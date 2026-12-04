@@ -64,7 +64,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     // Make a new JWT layer which will validate the tokens on requests
     let jwt_layer = JwtLayer::<Claim>::new(
         validation,
-        DecodingKey::from_secret("symmetric secret".as_bytes()),
+        // jsonwebtoken 12 returns a Result here: a secret can be rejected.
+        DecodingKey::from_secret("symmetric secret".as_bytes())?,
     );
 
     let mut service = ServiceBuilder::new().layer(jwt_layer).service_fn(handle);

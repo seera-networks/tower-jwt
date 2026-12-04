@@ -1,7 +1,7 @@
 [package]
 name = "seera-tower-jwt"
 description = "Tower middleware to parse JWTs on Authorization Bearers"
-version = "0.3.0-p1"
+version = "0.4.0-p1"
 license = "Apache-2.0"
 repository = "https://github.com/seera-networks/tower-jwt"
 documentation = "https://docs.rs/seera-tower-jwt"
@@ -13,7 +13,7 @@ edition = "2021"
 async-trait = "0.1.77"
 headers = "0.4.0"
 http = "^1.0.0"
-jsonwebtoken = { version = "10.3.0", default-features = false, features = ["use_pem"] }
+jsonwebtoken = { version = "12.0.0", default-features = false, features = ["use_pem"] }
 pin-project = "1.1.5"
 serde = { version = "1.0.197", features = ["derive"] }
 time = "0.3.47"
